@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 335.2 313.92">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient);
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="36.29" cy="165.84" fx="36.29" fy="165.84" r="261" gradientUnits="userSpaceOnUse">
+      <stop offset=".38" stop-color="#bd58e9"/>
+      <stop offset=".68" stop-color="#5b2a71"/>
+      <stop offset=".9" stop-color="#190c1f"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="-.67" width="335.2" height="315.26"/>
+  <path class="cls-1" d="M272.48,153.19l-27.91,148.79h-26.71l26.1-141.98-64.34,141.98h-41.88l63.12-141.97-115.92,141.97H18.76l120.11-148.81L18.78,13.76c-.33-3.7,1.31-.58,1.8-.58h67.38l110.46,127.41L138.95,13.17h41.88l61.91,128.64L219.07,13.17h26.71l26.7,140.01h0Z"/>
+</svg>

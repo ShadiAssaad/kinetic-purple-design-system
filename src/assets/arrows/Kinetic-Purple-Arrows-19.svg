@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 347.59 355.44">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-7);
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-6);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-8 {
+        isolation: isolate;
+      }
+
+      .cls-9 {
+        fill: #766591;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="-111.88" y1="262.5" x2="684.54" y2="269.37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff6b57"/>
+      <stop offset=".48" stop-color="#000002"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="-110.37" y1="87.07" x2="686.06" y2="93.95" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="-111.88" y1="262.41" x2="684.55" y2="269.29" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="-110.37" y1="87.89" x2="686.05" y2="94.77" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-5" x1="-111.85" y1="258.95" x2="684.58" y2="265.83" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-6" x1="-110.41" y1="92.4" x2="686.01" y2="99.28" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-7" x1="78.98" y1="198.47" x2="334.38" y2="138.61" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff6b57"/>
+      <stop offset=".02" stop-color="#f66860"/>
+      <stop offset=".1" stop-color="#ce5c90"/>
+      <stop offset=".18" stop-color="#ad52b8"/>
+      <stop offset=".26" stop-color="#944ad7"/>
+      <stop offset=".33" stop-color="#8144ed"/>
+      <stop offset=".41" stop-color="#7641fa"/>
+      <stop offset=".48" stop-color="#7340ff"/>
+      <stop offset=".61" stop-color="#5730c1"/>
+      <stop offset=".92" stop-color="#120a28"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+  </defs>
+  <g class="cls-8">
+    <polygon class="cls-7" points="241.59 345.07 220.3 343.71 262.02 186.21 283.31 187.56 241.59 345.07"/>
+    <polygon class="cls-6" points="283.66 169.82 262.37 168.47 226.17 10.63 247.45 11.99 283.66 169.82"/>
+    <polygon class="cls-9" points="247.45 11.99 226.17 10.63 253.19 10.55 274.47 11.9 247.45 11.99"/>
+    <polygon class="cls-5" points="170.1 344.89 148.82 343.54 212.72 185.17 234 186.53 170.1 344.89"/>
+    <polygon class="cls-4" points="234.34 170.6 213.06 169.24 154.68 10.45 175.97 11.81 234.34 170.6"/>
+    <polygon class="cls-9" points="175.97 11.81 154.68 10.45 199.93 10.42 221.21 11.77 175.97 11.81"/>
+    <polygon class="cls-2" points="54.77 344.61 33.49 343.25 144.66 176.95 165.94 178.31 54.77 344.61"/>
+    <polygon class="cls-3" points="165.94 178.31 144.66 176.95 39.36 10.16 60.64 11.52 165.94 178.31"/>
+    <polygon class="cls-9" points="60.64 11.52 39.36 10.16 108.33 10.19 129.62 11.55 60.64 11.52"/>
+    <polygon class="cls-1" points="60.64 11.52 129.62 11.55 234.34 170.6 175.97 11.81 221.21 11.77 283.66 169.82 247.45 11.99 274.47 11.9 317.34 178.73 268.6 345.28 241.59 345.07 283.31 187.56 215.34 345.14 170.1 344.89 234 186.53 123.75 344.92 54.77 344.61 165.94 178.31 60.64 11.52"/>
+  </g>
+</svg>

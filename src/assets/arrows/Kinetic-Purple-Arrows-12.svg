@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 618.69 313.92">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient);
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="314.39" cy="154.38" fx="314.39" fy="154.38" r="339.47" gradientTransform="translate(.89 20.88) rotate(.38) scale(1 .85)" gradientUnits="userSpaceOnUse">
+      <stop offset=".39" stop-color="#3be2ca"/>
+      <stop offset=".68" stop-color="#1d7165"/>
+      <stop offset=".9" stop-color="#081f1c"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+  </defs>
+  <rect width="619.19" height="315.26"/>
+  <path class="cls-1" d="M588.76,0v154.4L540.09,0l-29.21.14,42.1,148.55L482.51,0l-48.92.14,66.09,149.39L383.47,0l-74.07.14-74.07-.14-116.24,149.41L185.21.14l-48.92-.14-70.53,148.56L107.91.14l-29.21-.14L29.93,154.37V0h-14.07v313.95h14.07v-154.4l48.67,154.4,29.21-.14-42.1-148.55,70.48,148.69,48.92-.14-66.09-149.39,116.21,149.53,74.07-.14,74.07.14,116.24-149.41-66.13,149.28,48.92.14,70.53-148.56-42.15,148.42,29.21.14,48.77-154.37v154.37h14.07V0h-14.07ZM309.29,313.13l-116.47-156.13L309.4.82l116.47,156.13-116.57,156.17Z"/>
+</svg>

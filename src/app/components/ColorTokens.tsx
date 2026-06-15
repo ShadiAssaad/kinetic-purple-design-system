@@ -1,0 +1,121 @@
+import { primaryColors, secondaryColors, gradients, fonts, sectionLabel } from "../../lib/kp-tokens";
+
+const tints = [100, 80, 60, 40, 20];
+
+function mixWithWhite(hex: string, amount: number) {
+  const n = parseInt(hex.slice(1), 16);
+  const r = (n >> 16) & 255;
+  const g = (n >> 8) & 255;
+  const b = n & 255;
+  const mix = (c: number) => Math.round(c + (255 - c) * (1 - amount / 100));
+  return `rgb(${mix(r)}, ${mix(g)}, ${mix(b)})`;
+}
+
+const contrastRules = [
+  { wrong: "Black body text on Cosmic Purple", why: "Fails WCAG AA — always use white text on Cosmic Purple" },
+  { wrong: "Aqua Charge or Light Blue as body text on white", why: "Insufficient contrast — use only for fills, icons, or large display type" },
+  { wrong: "Two secondary colours adjacent without Midnight Black or white separation", why: "Creates visual vibration — separate vibrant pairs with a neutral" },
+];
+
+export function ColorTokens() {
+  return (
+    <section id="color" className="mb-16">
+      <p className="mb-3" style={sectionLabel}>Color System</p>
+      <h2 className="mb-3" style={{ fontSize: 40, color: "#0A0A0F" }}>
+        Two primaries. Four accents. Total intent.
+      </h2>
+      <p className="mb-10 max-w-2xl" style={{ fontSize: 16, fontFamily: fonts.body, fontWeight: 400, lineHeight: 1.6, color: "#6E6680" }}>
+        Midnight Black and Cosmic Purple carry the brand's weight — depth, sophistication,
+        motion. Aqua Charge, Magenta Mist, Light Blue, and Blazing Coral introduce energy
+        and human warmth. Use the primaries first; bring in accents to add life.
+      </p>
+
+      {/* Primary colours */}
+      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Primary Colours</p>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+        {primaryColors.map((c) => (
+          <div key={c.hex} className="rounded-[10px] overflow-hidden" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
+            <div
+              className="flex flex-col justify-end p-5"
+              style={{ background: c.hex, height: 140, color: c.textOn }}
+            >
+              <p style={{ fontFamily: fonts.display, fontWeight: 900, fontSize: 20, textTransform: "uppercase", letterSpacing: "0.04em" }}>
+                {c.name}
+              </p>
+            </div>
+            <div className="flex" style={{ height: 48 }}>
+              {tints.map((t) => (
+                <div key={t} className="flex-1 flex items-end justify-center pb-1" style={{ background: mixWithWhite(c.hex, t) }}>
+                  <span style={{ fontSize: 10, fontFamily: fonts.mono, color: t > 50 ? c.textOn : "#0A0A0F", opacity: 0.7 }}>{t}%</span>
+                </div>
+              ))}
+            </div>
+            <div className="p-4 grid grid-cols-2 gap-1" style={{ background: "#FFFFFF" }}>
+              <span style={{ fontSize: 12, fontFamily: fonts.mono, color: "#0A0A0F" }}>{c.hex}</span>
+              <span style={{ fontSize: 12, fontFamily: fonts.mono, color: "#6E6680", textAlign: "right" }}>{c.pantone}</span>
+              <span style={{ fontSize: 12, fontFamily: fonts.mono, color: "#6E6680" }}>{c.rgb}</span>
+              <span style={{ fontSize: 12, fontFamily: fonts.mono, color: "#6E6680", textAlign: "right" }}>{c.cmyk}</span>
+            </div>
+            <p className="px-4 pb-4" style={{ fontSize: 12, fontFamily: fonts.body, color: "#6E6680", lineHeight: 1.5 }}>{c.role}</p>
+          </div>
+        ))}
+      </div>
+
+      {/* Secondary colours */}
+      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Secondary Colours</p>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+        {secondaryColors.map((c) => (
+          <div key={c.hex} className="rounded-[10px] overflow-hidden" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
+            <div className="flex items-end p-3" style={{ background: c.hex, height: 92, color: c.textOn }}>
+              <p style={{ fontFamily: fonts.display, fontWeight: 900, fontSize: 14, textTransform: "uppercase" }}>{c.name}</p>
+            </div>
+            <div className="flex" style={{ height: 32 }}>
+              {tints.map((t) => (
+                <div key={t} style={{ flex: 1, background: mixWithWhite(c.hex, t) }} />
+              ))}
+            </div>
+            <div className="p-3">
+              <p style={{ fontSize: 12, fontFamily: fonts.mono, color: "#0A0A0F" }}>{c.hex}</p>
+              <p style={{ fontSize: 11, fontFamily: fonts.mono, color: "#6E6680" }}>{c.pantone}</p>
+              <p className="mt-2" style={{ fontSize: 11, fontFamily: fonts.body, color: "#6E6680", lineHeight: 1.5 }}>{c.role}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {/* Gradients */}
+      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Signature Gradients</p>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+        {Object.entries(gradients).map(([name, value]) => (
+          <div key={name} className="rounded-[10px] overflow-hidden" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
+            <div style={{ height: 88, background: value }} />
+            <div className="p-3">
+              <p style={{ fontSize: 13, fontFamily: fonts.display, fontWeight: 900, color: "#0A0A0F", textTransform: "capitalize" }}>{name}</p>
+              <p style={{ fontSize: 11, fontFamily: fonts.mono, color: "#6E6680", wordBreak: "break-all" }}>{value}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+      <p className="mb-10 -mt-6" style={{ fontSize: 13, fontFamily: fonts.body, color: "#6E6680", lineHeight: 1.5 }}>
+        Gradients are reserved for hero backgrounds, brand illustration, and inverted logo
+        treatments. Never apply a gradient to UI components, buttons, or text.
+      </p>
+
+      {/* Contrast rules */}
+      <div className="p-6 rounded-[10px]" style={{ background: "#FFF1ED", border: "1px solid rgba(255,107,87,0.25)" }}>
+        <p className="mb-4" style={{ ...sectionLabel, color: "#E2492F" }}>Contrast Rules — Non-Negotiable</p>
+        <div className="flex flex-col gap-3">
+          {contrastRules.map((r) => (
+            <div key={r.wrong} className="flex items-start gap-3">
+              <span style={{ fontSize: 14, fontWeight: 700, color: "#E2492F", lineHeight: 1.3 }}>×</span>
+              <div>
+                <span style={{ fontSize: 13, fontFamily: fonts.body, fontWeight: 700, color: "#0A0A0F" }}>{r.wrong}</span>
+                <span style={{ fontSize: 13, fontFamily: fonts.body, fontWeight: 400, color: "#6E6680" }}> — {r.why}</span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
