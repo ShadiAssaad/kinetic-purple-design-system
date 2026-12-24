@@ -29,8 +29,8 @@ export function AccordionShowcase() {
           <AccordionItem value="item-2">
             <AccordionTrigger>When can I use Aqua Charge as text?</AccordionTrigger>
             <AccordionContent>
-              Only on dark surfaces, or for large display type. On white backgrounds,
-              use it for fills, icons, and accents — not body copy.
+              Only on dark surfaces. On white backgrounds, use it for fills and set
+              text and icons in its dark shade, #007A6E.
             </AccordionContent>
           </AccordionItem>
           <AccordionItem value="item-3">

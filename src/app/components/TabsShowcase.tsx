@@ -1,5 +1,5 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "./ui/tabs";
-import { fonts } from "../../lib/kp-tokens";
+import { textStyles } from "../../lib/kp-tokens";
 import { SectionHeader, Demo, SubLabel } from "./Showcase";
 
 export function TabsShowcase() {
@@ -20,17 +20,17 @@ export function TabsShowcase() {
             <TabsTrigger value="empower">Empower</TabsTrigger>
           </TabsList>
           <TabsContent value="connect">
-            <p style={{ fontSize: 13, fontFamily: fonts.body, color: "#6E6680" }}>
+            <p style={{ ...textStyles.bodyS, color: "#6E6680" }}>
               Capture first touchpoints and route new relationships to the right team.
             </p>
           </TabsContent>
           <TabsContent value="analyse">
-            <p style={{ fontSize: 13, fontFamily: fonts.body, color: "#6E6680" }}>
+            <p style={{ ...textStyles.bodyS, color: "#6E6680" }}>
               Surface signals across the relationship to understand health and intent.
             </p>
           </TabsContent>
           <TabsContent value="empower">
-            <p style={{ fontSize: 13, fontFamily: fonts.body, color: "#6E6680" }}>
+            <p style={{ ...textStyles.bodyS, color: "#6E6680" }}>
               Equip teams with recommended next actions and playbooks.
             </p>
           </TabsContent>

@@ -2,7 +2,7 @@
 
 A Vite + React + TypeScript + Tailwind CSS v4 design system for the **Kinetic Purple** brand — "Guiding Data to Deeper Relationships."
 
-Built on [shadcn/ui](https://ui.shadcn.com/) + Radix primitives, restyled with KP brand tokens (Cosmic Purple, Midnight Black, Aqua Charge, Magenta Mist, Light Blue, Blazing Coral) and brand typefaces (Nexa, Gotham, Montserrat, TT Fors Trial).
+Built on [shadcn/ui](https://ui.shadcn.com/) + Radix primitives, restyled with KP brand tokens (Cosmic Purple, Midnight Black, Aqua Charge, Magenta Mist, Light Blue, Blazing Coral) and one typeface, Montserrat.
 
 ## Getting started
 
@@ -31,12 +31,12 @@ src/
       Showcase.tsx           # Shared SectionHeader / Demo / SubLabel helpers
       BrandHero.tsx          # Hero section with logo + tagline
       ColorTokens.tsx        # Color palette + tints
-      TypographyScale.tsx    # Type scale + typeface specimens
+      TypographyScale.tsx    # The 16 type levels
       SpacingTokens.tsx      # Spacing & radius scale
       LogoShowcase.tsx       # Logo lockups, clear space, do's/don'ts
       GraphicDeviceShowcase.tsx  # "Momentum K" arrow device & patterns
   assets/
-    fonts/                   # Nexa, Gotham, Montserrat, TT Fors Trial
+    fonts/                   # Montserrat (SIL Open Font License)
     logo/                    # Logo lockup variations (SVG/PNG)
     arrows/                  # "Momentum K" graphic device variations
   lib/

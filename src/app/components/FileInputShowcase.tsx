@@ -4,6 +4,7 @@ import { Calendar } from "./ui/calendar";
 import { Popover, PopoverContent, PopoverTrigger } from "./ui/popover";
 import { Label } from "./ui/label";
 import { CalendarIcon, Upload } from "lucide-react";
+import { textStyles } from "../../lib/kp-tokens";
 import { SectionHeader, Demo, SubLabel } from "./Showcase";
 
 export function FileInputShowcase() {
@@ -47,8 +48,8 @@ export function FileInputShowcase() {
           }}
         >
           <Upload style={{ color: "#7340FF" }} />
-          <p style={{ fontSize: 13, fontWeight: 700, color: "#0A0A0F" }}>Drag and drop a file</p>
-          <p style={{ fontSize: 12, color: "#6E6680" }}>or click to browse — CSV, PDF up to 10MB</p>
+          <p style={{ ...textStyles.label, color: "#0A0A0F" }}>Drag and drop a file</p>
+          <p style={{ ...textStyles.caption, color: "#6E6680" }}>or click to browse — CSV, PDF up to 10MB</p>
           <Button variant="outline" size="sm" className="mt-2">Choose file</Button>
         </div>
       </Demo>
