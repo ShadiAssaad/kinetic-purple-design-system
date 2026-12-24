@@ -32,7 +32,7 @@ export function GraphicDeviceShowcase() {
   return (
     <section id="patterns" className="mb-16">
       <p className="mb-3" style={sectionLabel}>Graphic Device — Momentum K</p>
-      <h2 className="mb-3" style={{ ...textStyles.heading1, color: "#0A0A0F" }}>Thin to bold. Always moving forward.</h2>
+      <h2 className="mb-3" style={{ ...textStyles.heading2, color: "#0A0A0F" }}>Thin to bold. Always moving forward.</h2>
       <p className="mb-10 max-w-2xl" style={{ ...textStyles.body, color: "#6E6680" }}>
         The repeated arrow — moving from thin to bold — symbolises continuous progress and
         the evolving nature of customer engagement. It is the brand's single most flexible
@@ -40,18 +40,18 @@ export function GraphicDeviceShowcase() {
       </p>
 
       {/* Colour variations */}
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Arrow Mark — Colour Variations</p>
+      <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>Arrow Mark — Colour Variations</p>
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-10">
         {arrowColors.map((a) => (
           <div key={a.name} className="rounded-[10px] flex flex-col items-center gap-2 p-4" style={{ background: a.bg, border: "1px solid rgba(0,0,0,0.08)" }}>
             <img src={a.src} alt={a.name} style={{ width: "100%", filter: a.invert ? "none" : "none" }} />
-            <p style={{ ...textStyles.labelS, letterSpacing: "0.06em", color: "#6E6680", textAlign: "center" }}>{a.name}</p>
+            <p style={{ ...textStyles.caption, color: "#6E6680", textAlign: "center" }}>{a.name}</p>
           </div>
         ))}
       </div>
 
       {/* Gradient hero banners */}
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Gradient Banners</p>
+      <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>Gradient Banners</p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
         <div className="relative rounded-[10px] overflow-hidden flex items-center" style={{ background: "#000000", minHeight: 200 }}>
           <img src={gradient1} alt="Cosmic Purple gradient arrow" className="absolute" style={{ right: "-10%", height: "130%", opacity: 0.95 }} />
@@ -68,7 +68,7 @@ export function GraphicDeviceShowcase() {
       </div>
 
       {/* Diamond / relationship layer pattern */}
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Relationship Layers — Diamond Pattern</p>
+      <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>Relationship Layers — Diamond Pattern</p>
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
         {diamonds.map((d) => (
           <div key={d.name} className="rounded-[10px] overflow-hidden flex items-center justify-center p-4" style={{ background: "#000000", minHeight: 140 }}>
@@ -80,7 +80,7 @@ export function GraphicDeviceShowcase() {
       {/* Usage notes */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="p-6 rounded-[10px]" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
-          <p className="mb-3" style={{ ...sectionLabel, color: "#6E6680" }}>Where to Use</p>
+          <p className="mb-3" style={{ ...textStyles.label, color: "#0A0A0F" }}>Where to Use</p>
           <ul className="flex flex-col gap-2">
             {[
               "Section dividers and content transitions",
@@ -96,7 +96,7 @@ export function GraphicDeviceShowcase() {
           </ul>
         </div>
         <div className="p-6 rounded-[10px]" style={{ background: "#FFF1ED", border: "1px solid rgba(255,107,87,0.25)" }}>
-          <p className="mb-3" style={{ ...sectionLabel, color: accentText.coral }}>Avoid</p>
+          <p className="mb-3" style={{ ...textStyles.label, color: accentText.coral }}>Avoid</p>
           <ul className="flex flex-col gap-2">
             {[
               "Mixing more than two arrow colours in one composition",

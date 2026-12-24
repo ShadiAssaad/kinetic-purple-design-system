@@ -26,27 +26,40 @@ Brand journey: **Connect → Analyse → Empower → Expand**
 
 ## Typography
 
-- **Montserrat** (300–800) for everything. It is open source under the SIL Open Font License (`src/assets/fonts/OFL.txt`). Don't add font files without a licence that allows it.
-- Use one of the 16 levels, as a Tailwind class (`text-heading-1`) or through `textStyles` in `src/lib/kp-tokens.ts`. Each sets size, line height and weight. Don't set custom sizes.
+- **Montserrat** for everything. It is open source under the SIL Open Font License (`src/assets/fonts/OFL.txt`). Don't add font files without a licence that allows it.
+- **Size and colour carry the hierarchy. Weight only supports it.** Set secondary text in `text-muted-foreground` before reaching for a heavier weight.
+- There are four weights, named by role in `theme.css`:
+
+| Weight | Token | Use |
+|---|---|---|
+| Regular 400 | `--kp-weight-text` | Everything people read, including table cells and metric names |
+| Medium 500 | `--kp-weight-interface` | Controls, badges, column headers and small headings |
+| Semibold 600 | `--kp-weight-heading` | Section titles, card titles and key figures |
+| Bold 700 | `--kp-weight-display` | The page title or hero, once per page |
+
+- Use Overline at most once per section. Don't put it on card titles, metric names or table headers.
+- For emphasis inside a paragraph, use Medium.
+- Tokens have two layers: raw values (`--kp-size-*`, `--kp-leading-*`, `--kp-weight-*`, `--kp-tracking-*`) and the 16 levels built from them. Components use only the levels.
+- Use one of the 16 levels, as a Tailwind class (`text-heading-1`) or through `textStyles` in `src/lib/kp-tokens.ts`. Each sets size, line height, weight and tracking. Don't set custom sizes.
 
 | Level | Class | Size / line / weight | Use |
 |---|---|---|---|
-| Display L | `text-display-l` | 56 / 60 / 800 | Hero statements |
-| Display M | `text-display-m` | 44 / 48 / 800 | Section openers |
-| Heading 1 | `text-heading-1` | 36 / 44 / 800 | Page title |
-| Heading 2 | `text-heading-2` | 28 / 36 / 800 | Page section |
-| Heading 3 | `text-heading-3` | 22 / 28 / 700 | Card or panel title |
-| Heading 4 | `text-heading-4` | 18 / 24 / 600 | Group inside a card, dialog title |
-| Metric L | `text-metric-l` | 32 / 40 / 800 | Headline figures |
-| Metric M | `text-metric-m` | 24 / 32 / 700 | Secondary figures |
+| Display L | `text-display-l` | 56 / 60 / 700 | Hero statements |
+| Display M | `text-display-m` | 44 / 48 / 700 | Section openers |
+| Heading 1 | `text-heading-1` | 36 / 44 / 700 | Page title |
+| Heading 2 | `text-heading-2` | 28 / 36 / 600 | Page section |
+| Heading 3 | `text-heading-3` | 22 / 28 / 600 | Card or panel title |
+| Heading 4 | `text-heading-4` | 18 / 24 / 500 | Group inside a card, dialog title |
+| Metric L | `text-metric-l` | 32 / 40 / 600 | Headline figures |
+| Metric M | `text-metric-m` | 24 / 32 / 600 | Secondary figures |
 | Body L | `text-body-l` | 18 / 28 / 400 | Introductions and summaries |
 | Body | `text-body` | 16 / 24 / 400 | Default reading text |
 | Body S | `text-body-s` | 14 / 20 / 400 | Table cells and interface text |
-| Label | `text-label` | 14 / 20 / 600 | Buttons, tabs and form labels |
-| Label S | `text-label-s` | 12 / 16 / 600 | Metric names, badges and column headers |
+| Label | `text-label` | 14 / 20 / 500 | Buttons, tabs and form labels |
+| Label S | `text-label-s` | 12 / 16 / 500 | Badges and column headers |
 | Caption | `text-caption` | 12 / 16 / 400 | Help text and timestamps |
-| Overline | `text-overline` + `uppercase` | 12 / 16 / 700 | Section marker |
-| Micro | `text-micro` | 11 / 16 / 500 | Chart axes and dense table notes only |
+| Overline | `text-overline` + `uppercase` | 12 / 16 / 500 | Section marker |
+| Micro | `text-micro` | 11 / 16 / 400 | Chart axes and dense table notes only |
 
 - Tailwind's `text-base`, `text-sm` and `text-xs` match Body, Body S and Caption in size, so shadcn/ui components that use them stay on the scale.
 

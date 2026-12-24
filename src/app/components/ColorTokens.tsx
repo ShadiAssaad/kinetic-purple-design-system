@@ -28,7 +28,7 @@ export function ColorTokens() {
   return (
     <section id="color" className="mb-16">
       <p className="mb-3" style={sectionLabel}>Color System</p>
-      <h2 className="mb-3" style={{ ...textStyles.heading1, color: "#0A0A0F" }}>
+      <h2 className="mb-3" style={{ ...textStyles.heading2, color: "#0A0A0F" }}>
         Two primaries. Four accents. Total intent.
       </h2>
       <p className="mb-10 max-w-2xl" style={{ ...textStyles.body, color: "#6E6680" }}>
@@ -38,7 +38,7 @@ export function ColorTokens() {
       </p>
 
       {/* Primary colours */}
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Primary Colours</p>
+      <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>Primary Colours</p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
         {primaryColors.map((c) => (
           <div key={c.hex} className="rounded-[10px] overflow-hidden" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
@@ -69,7 +69,7 @@ export function ColorTokens() {
       </div>
 
       {/* Secondary colours */}
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Secondary Colours</p>
+      <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>Secondary Colours</p>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
         {secondaryColors.map((c) => (
           <div key={c.hex} className="rounded-[10px] overflow-hidden" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
@@ -92,7 +92,7 @@ export function ColorTokens() {
       </div>
 
       {/* Gradients */}
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Signature Gradients</p>
+      <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>Signature Gradients</p>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
         {Object.entries(gradients).map(([name, value]) => (
           <div key={name} className="rounded-[10px] overflow-hidden" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
@@ -111,7 +111,7 @@ export function ColorTokens() {
 
       {/* Contrast rules */}
       <div className="p-6 rounded-[10px]" style={{ background: "#FFF1ED", border: "1px solid rgba(255,107,87,0.25)" }}>
-        <p className="mb-4" style={{ ...sectionLabel, color: accentText.coral }}>Contrast Rules — Non-Negotiable</p>
+        <p className="mb-4" style={{ ...textStyles.label, color: accentText.coral }}>Contrast Rules — Non-Negotiable</p>
         <div className="flex flex-col gap-3">
           {contrastRules.map((r) => (
             <div key={r.wrong} className="flex items-start gap-3">

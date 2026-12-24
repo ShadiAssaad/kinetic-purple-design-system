@@ -32,7 +32,7 @@ export function MotionShowcase() {
           <thead>
             <tr style={{ background: "#FAF9FC" }}>
               {["Event", "Duration", "Easing", "Behavior"].map((h) => (
-                <th key={h} className="text-left px-4 py-2" style={{ ...textStyles.overline, color: "#6E6680" }}>{h}</th>
+                <th key={h} className="text-left px-4 py-2" style={{ ...textStyles.labelS, color: "#6E6680" }}>{h}</th>
               ))}
             </tr>
           </thead>

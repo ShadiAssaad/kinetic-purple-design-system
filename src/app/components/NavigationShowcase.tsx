@@ -1,6 +1,6 @@
 import { Home, Users, BarChart3, Settings, Search, Bell } from "lucide-react";
 import iconMark from "../../assets/arrows/Kinetic-Purple-Arrows-05.svg?url";
-import { textStyles } from "../../lib/kp-tokens";
+import { textStyles, weights } from "../../lib/kp-tokens";
 import { SectionHeader, SubLabel } from "./Showcase";
 
 const navItems = [
@@ -33,7 +33,7 @@ export function NavigationShowcase() {
               className="flex items-center gap-2 px-3 py-2 rounded-md"
               style={{
                 ...textStyles.bodyS,
-                fontWeight: item.active ? 600 : 400,
+                fontWeight: item.active ? weights.interface : weights.text,
                 background: item.active ? "#7340FF" : "transparent",
                 color: item.active ? "#FFFFFF" : "rgba(255,255,255,0.6)",
               }}

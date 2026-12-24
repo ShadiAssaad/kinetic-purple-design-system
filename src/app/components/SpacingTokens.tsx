@@ -23,13 +23,13 @@ export function SpacingTokens() {
   return (
     <section id="spacing" className="mb-16">
       <p className="mb-3" style={sectionLabel}>Spacing &amp; Radius</p>
-      <h2 className="mb-3" style={{ ...textStyles.heading1, color: "#0A0A0F" }}>An 8px rhythm, sharpened with angular accents.</h2>
+      <h2 className="mb-3" style={{ ...textStyles.heading2, color: "#0A0A0F" }}>An 8px rhythm, sharpened with angular accents.</h2>
       <p className="mb-10 max-w-2xl" style={{ ...textStyles.body, color: "#6E6680" }}>
         Layouts are built on a 4/8px base scale. Corners stay soft on UI surfaces — radius
         is restrained so the angular Momentum K mark remains the system's sharpest shape.
       </p>
 
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Spacing Scale</p>
+      <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>Spacing Scale</p>
       <div className="flex flex-col gap-3 mb-10">
         {spacing.map((s) => (
           <div key={s.name} className="flex items-center gap-4">
@@ -40,7 +40,7 @@ export function SpacingTokens() {
         ))}
       </div>
 
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Radius Scale</p>
+      <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>Radius Scale</p>
       <div className="grid grid-cols-2 sm:grid-cols-5 gap-4">
         {radii.map((r) => (
           <div key={r.name} className="flex flex-col items-center gap-2">

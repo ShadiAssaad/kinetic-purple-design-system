@@ -45,7 +45,7 @@ export function TableShowcase() {
           <TableBody>
             {rows.map((r) => (
               <TableRow key={r.name}>
-                <TableCell className="text-label">{r.name}</TableCell>
+                <TableCell>{r.name}</TableCell>
                 <TableCell>{r.stage}</TableCell>
                 <TableCell>{r.owner}</TableCell>
                 <TableCell>{r.score}</TableCell>

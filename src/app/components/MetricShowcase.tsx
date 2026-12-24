@@ -22,7 +22,7 @@ export function MetricShowcase() {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {metrics.map((m) => (
           <div key={m.label} className="p-5 rounded-[10px]" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
-            <p style={{ ...textStyles.labelS, color: "#6E6680", marginBottom: 4 }}>
+            <p style={{ ...textStyles.bodyS, color: "#6E6680", marginBottom: 4 }}>
               {m.label}
             </p>
             <p style={{ ...textStyles.metricL, color: "#0A0A0F", marginBottom: 6 }}>

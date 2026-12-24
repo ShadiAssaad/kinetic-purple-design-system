@@ -29,7 +29,7 @@ import { AvatarShowcase } from "./components/AvatarShowcase";
 import { ToastShowcase } from "./components/ToastShowcase";
 import { MotionShowcase } from "./components/MotionShowcase";
 import { Toaster } from "./components/ui/sonner";
-import { textStyles } from "../lib/kp-tokens";
+import { textStyles, weights } from "../lib/kp-tokens";
 
 const navItems = [
   { id: "brand", label: "Brand" },
@@ -143,7 +143,7 @@ export default function App() {
                 onClick={() => scrollTo(item.id)}
                 style={{
                   ...textStyles.bodyS,
-                  fontWeight: active === item.id ? 600 : 400,
+                  fontWeight: active === item.id ? weights.interface : weights.text,
                   display: "block",
                   width: "100%",
                   textAlign: "left",
@@ -223,7 +223,7 @@ export default function App() {
                 onClick={() => scrollTo(item.id)}
                 style={{
                   ...textStyles.body,
-                  fontWeight: active === item.id ? 600 : 400,
+                  fontWeight: active === item.id ? weights.interface : weights.text,
                   display: "block",
                   width: "100%",
                   textAlign: "left",

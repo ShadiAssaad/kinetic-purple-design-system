@@ -13,6 +13,7 @@ const level = (name: string) => ({
   fontSize: `var(--text-${name})`,
   lineHeight: `var(--text-${name}--line-height)`,
   fontWeight: `var(--text-${name}--font-weight)`,
+  letterSpacing: `var(--text-${name}--letter-spacing, normal)`,
 });
 
 export const textStyles = {
@@ -32,10 +33,15 @@ export const textStyles = {
   caption: level("caption"),
   overline: {
     ...level("overline"),
-    letterSpacing: "var(--text-overline--letter-spacing)",
     textTransform: "uppercase" as const,
   },
   micro: level("micro"),
+};
+
+// For the few places that change weight on a state, such as the active nav item.
+export const weights = {
+  text: "var(--kp-weight-text)",
+  interface: "var(--kp-weight-interface)",
 };
 
 // Dark text for bright accent fills, and accent-coloured text for light surfaces.
