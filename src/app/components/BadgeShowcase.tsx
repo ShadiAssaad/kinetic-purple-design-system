@@ -1,5 +1,5 @@
 import { Badge } from "./ui/badge";
-import { fonts } from "../../lib/kp-tokens";
+import { accentText, textStyles } from "../../lib/kp-tokens";
 import { SectionHeader, Demo, SubLabel } from "./Showcase";
 
 export function BadgeShowcase() {
@@ -23,14 +23,14 @@ export function BadgeShowcase() {
       <Demo label="Stage indicators">
         {[
           { label: "Connect", bg: "#ECE3FF", fg: "#5B21D6" },
-          { label: "Analyse", bg: "#E8FBF6", fg: "#0E9C86" },
-          { label: "Empower", bg: "#F8E9FC", fg: "#8C2BB5" },
-          { label: "Expand", bg: "#FFF1ED", fg: "#E2492F" },
+          { label: "Analyse", bg: "#E8FBF6", fg: accentText.aqua },
+          { label: "Empower", bg: "#F8E9FC", fg: accentText.magenta },
+          { label: "Expand", bg: "#FFF1ED", fg: accentText.coral },
         ].map((s) => (
           <span
             key={s.label}
             className="inline-flex items-center rounded-md px-2 py-0.5"
-            style={{ background: s.bg, color: s.fg, fontSize: 12, fontFamily: fonts.body, fontWeight: 700 }}
+            style={{ ...textStyles.labelS, background: s.bg, color: s.fg }}
           >
             {s.label}
           </span>

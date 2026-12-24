@@ -1,7 +1,7 @@
 import logoOnDark from "../../assets/logo/Kinetic-Purple-logo-04.svg?url";
 import logoOnLight from "../../assets/logo/Kinetic-Purple-logo-03.svg?url";
 import arrowGradient from "../../assets/arrows/Kinetic-Purple-Arrows-08.svg?url";
-import { fonts } from "../../lib/kp-tokens";
+import { textStyles } from "../../lib/kp-tokens";
 
 export function BrandHero() {
   return (
@@ -41,11 +41,7 @@ export function BrandHero() {
           <p
             className="mb-5"
             style={{
-              fontSize: 12,
-              fontFamily: fonts.support,
-              fontWeight: 700,
-              letterSpacing: "0.2em",
-              textTransform: "uppercase",
+              ...textStyles.overline,
               color: "#3BE2CA",
             }}
           >
@@ -59,10 +55,7 @@ export function BrandHero() {
           <p
             className="mt-6 max-w-xl"
             style={{
-              fontSize: 18,
-              fontFamily: fonts.display,
-              fontWeight: 900,
-              lineHeight: 1.3,
+              ...textStyles.heading4,
               color: "#FFFFFF",
             }}
           >
@@ -71,10 +64,7 @@ export function BrandHero() {
           <p
             className="mt-3 max-w-xl"
             style={{
-              fontSize: 15,
-              fontFamily: fonts.body,
-              fontWeight: 400,
-              lineHeight: 1.6,
+              ...textStyles.body,
               color: "rgba(255,255,255,0.64)",
             }}
           >
@@ -98,11 +88,7 @@ export function BrandHero() {
         <div
           className="ml-auto text-right"
           style={{
-            fontSize: 12,
-            fontFamily: fonts.support,
-            fontWeight: 700,
-            letterSpacing: "0.16em",
-            textTransform: "uppercase",
+            ...textStyles.overline,
             color: "#6E6680",
           }}
         >

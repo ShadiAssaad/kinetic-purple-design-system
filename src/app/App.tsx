@@ -29,7 +29,7 @@ import { AvatarShowcase } from "./components/AvatarShowcase";
 import { ToastShowcase } from "./components/ToastShowcase";
 import { MotionShowcase } from "./components/MotionShowcase";
 import { Toaster } from "./components/ui/sonner";
-import { fonts } from "../lib/kp-tokens";
+import { textStyles, weights } from "../lib/kp-tokens";
 
 const navItems = [
   { id: "brand", label: "Brand" },
@@ -125,10 +125,10 @@ export default function App() {
         className="hidden md:flex"
       >
         <div style={{ padding: "20px 20px 12px", borderBottom: "1px solid rgba(0,0,0,0.10)" }}>
-          <p style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.16em", textTransform: "uppercase", color: "#A59CBD", marginBottom: 4 }}>
+          <p style={{ ...textStyles.overline, color: "#6E6680", marginBottom: 4 }}>
             Kinetic Purple
           </p>
-          <p style={{ fontSize: 13, fontFamily: fonts.body, fontWeight: 700, color: "#0A0A0F" }}>
+          <p style={{ ...textStyles.label, color: "#0A0A0F" }}>
             Design System v1.0
           </p>
         </div>
@@ -142,6 +142,8 @@ export default function App() {
               <button
                 onClick={() => scrollTo(item.id)}
                 style={{
+                  ...textStyles.bodyS,
+                  fontWeight: active === item.id ? weights.interface : weights.text,
                   display: "block",
                   width: "100%",
                   textAlign: "left",
@@ -149,10 +151,7 @@ export default function App() {
                   borderRadius: 6,
                   border: "none",
                   cursor: "pointer",
-                  fontFamily: fonts.body,
-                  fontSize: 13,
-                  fontWeight: active === item.id ? 700 : 400,
-                  color: active === item.id ? "#7340FF" : "#6E6680",
+                  color: active === item.id ? "#5B21D6" : "#6E6680",
                   background: active === item.id ? "#ECE3FF" : "transparent",
                   transition: "background 180ms ease-out, color 180ms ease-out",
                 }}
@@ -176,14 +175,14 @@ export default function App() {
         </nav>
 
         <div style={{ padding: "16px 20px", borderTop: "1px solid rgba(0,0,0,0.10)" }}>
-          <p style={{ fontSize: 11, fontWeight: 400, letterSpacing: "0.08em", textTransform: "uppercase", color: "#A59CBD", lineHeight: 1.6 }}>
+          <p style={{ ...textStyles.micro, letterSpacing: "0.08em", textTransform: "uppercase", color: "#6E6680" }}>
             Guiding Data
             <br />
             to Deeper Relationships
           </p>
           <div style={{ marginTop: 8, display: "flex", alignItems: "center", gap: 6 }}>
             <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#3BE2CA", display: "inline-block" }} />
-            <span style={{ fontSize: 11, fontWeight: 400, color: "#6E6680" }}>Live system</span>
+            <span style={{ ...textStyles.micro, color: "#6E6680" }}>Live system</span>
           </div>
         </div>
       </aside>
@@ -195,13 +194,13 @@ export default function App() {
           className="md:hidden flex items-center px-5 py-4"
           style={{ background: "#FFFFFF", borderBottom: "1px solid rgba(0,0,0,0.10)", position: "sticky", top: 0, zIndex: 20 }}
         >
-          <p style={{ fontSize: 13, fontFamily: fonts.body, fontWeight: 700, color: "#0A0A0F" }}>
+          <p style={{ ...textStyles.label, color: "#0A0A0F" }}>
             Kinetic Purple Design System
           </p>
           <button
             className="ml-auto"
             onClick={() => setSidebarOpen(!sidebarOpen)}
-            style={{ fontFamily: fonts.support, fontSize: 12, fontWeight: 700, color: "#7340FF", background: "none", border: "none", cursor: "pointer", letterSpacing: "0.08em", textTransform: "uppercase" }}
+            style={{ ...textStyles.overline, color: "#7340FF", background: "none", border: "none", cursor: "pointer" }}
           >
             {sidebarOpen ? "Close" : "Menu"}
           </button>
@@ -213,7 +212,7 @@ export default function App() {
             <div className="flex justify-end mb-4">
               <button
                 onClick={() => setSidebarOpen(false)}
-                style={{ fontFamily: fonts.support, fontSize: 12, fontWeight: 700, color: "#7340FF", background: "none", border: "none", cursor: "pointer", letterSpacing: "0.08em", textTransform: "uppercase" }}
+                style={{ ...textStyles.overline, color: "#7340FF", background: "none", border: "none", cursor: "pointer" }}
               >
                 Close
               </button>
@@ -223,6 +222,8 @@ export default function App() {
                 key={item.id}
                 onClick={() => scrollTo(item.id)}
                 style={{
+                  ...textStyles.body,
+                  fontWeight: active === item.id ? weights.interface : weights.text,
                   display: "block",
                   width: "100%",
                   textAlign: "left",
@@ -230,10 +231,7 @@ export default function App() {
                   borderRadius: 6,
                   border: "none",
                   cursor: "pointer",
-                  fontFamily: fonts.body,
-                  fontSize: 16,
-                  fontWeight: active === item.id ? 700 : 400,
-                  color: active === item.id ? "#7340FF" : "#0A0A0F",
+                  color: active === item.id ? "#5B21D6" : "#0A0A0F",
                   background: active === item.id ? "#ECE3FF" : "transparent",
                   marginBottom: 4,
                 }}

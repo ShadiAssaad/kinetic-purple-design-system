@@ -16,7 +16,7 @@ export function ModalShowcase() {
       <SectionHeader
         eyebrow="Components"
         title="Modals"
-        description="Modals dim the page with a Midnight Black scrim and use Nexa for the title — keeping focus on a single decision."
+        description="Modals dim the page with a Midnight Black scrim and use Heading 4 for the title — keeping focus on a single decision."
       />
 
       <SubLabel>Confirmation Dialog</SubLabel>

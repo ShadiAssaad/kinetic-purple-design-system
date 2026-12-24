@@ -1,79 +1,101 @@
-import { fonts, sectionLabel } from "../../lib/kp-tokens";
+import { TypePageExample } from "./TypePageExample";
+import { fonts, sectionLabel, textStyles } from "../../lib/kp-tokens";
 
-const displayScale = [
-  { label: "Display / 56", size: 56, weight: 900, sample: "Evolving Relationships" },
-  { label: "H1 / 40", size: 40, weight: 900, sample: "Guiding data to deeper relationships" },
-  { label: "H2 / 28", size: 28, weight: 900, sample: "Connect. Analyse. Empower. Expand." },
-  { label: "H3 / 20", size: 20, weight: 700, sample: "Momentum K — relationship layers" },
+type Level = { name: string; token: string; spec: string; style: object; use: string };
+
+const groups: { title: string; levels: Level[] }[] = [
+  {
+    title: "Display",
+    levels: [
+      { name: "Display L", token: "text-display-l", spec: "56 / 60 / 700", style: textStyles.displayL, use: "Hero statements" },
+      { name: "Display M", token: "text-display-m", spec: "44 / 48 / 700", style: textStyles.displayM, use: "Section openers" },
+    ],
+  },
+  {
+    title: "Headings",
+    levels: [
+      { name: "Heading 1", token: "text-heading-1", spec: "36 / 44 / 700", style: textStyles.heading1, use: "Page title" },
+      { name: "Heading 2", token: "text-heading-2", spec: "28 / 36 / 600", style: textStyles.heading2, use: "Page section" },
+      { name: "Heading 3", token: "text-heading-3", spec: "22 / 28 / 600", style: textStyles.heading3, use: "Card or panel title" },
+      { name: "Heading 4", token: "text-heading-4", spec: "18 / 24 / 500", style: textStyles.heading4, use: "Group inside a card, dialog title" },
+    ],
+  },
+  {
+    title: "Metrics",
+    levels: [
+      { name: "Metric L", token: "text-metric-l", spec: "32 / 40 / 600", style: textStyles.metricL, use: "$182,406" },
+      { name: "Metric M", token: "text-metric-m", spec: "24 / 32 / 600", style: textStyles.metricM, use: "76.3%" },
+    ],
+  },
+  {
+    title: "Body",
+    levels: [
+      { name: "Body L", token: "text-body-l", spec: "18 / 28 / 400", style: textStyles.bodyL, use: "Introductions and summaries" },
+      { name: "Body", token: "text-body", spec: "16 / 24 / 400", style: textStyles.body, use: "Default reading text" },
+      { name: "Body S", token: "text-body-s", spec: "14 / 20 / 400", style: textStyles.bodyS, use: "Table cells and interface text" },
+    ],
+  },
+  {
+    title: "Labels & Support",
+    levels: [
+      { name: "Label", token: "text-label", spec: "14 / 20 / 500", style: textStyles.label, use: "Buttons, tabs and form labels" },
+      { name: "Label S", token: "text-label-s", spec: "12 / 16 / 500", style: textStyles.labelS, use: "Badges and column headers" },
+      { name: "Caption", token: "text-caption", spec: "12 / 16 / 400", style: textStyles.caption, use: "Help text and timestamps" },
+      { name: "Overline", token: "text-overline", spec: "12 / 16 / 500", style: textStyles.overline, use: "Section marker" },
+      { name: "Micro", token: "text-micro", spec: "11 / 16 / 400", style: textStyles.micro, use: "Chart axes and dense table notes only" },
+    ],
+  },
 ];
 
-const bodyScale = [
-  { label: "Body Large / 18", size: 18, weight: 400, sample: "Kinetic Purple guides every interaction from first contact to lasting partnership." },
-  { label: "Body / 16", size: 16, weight: 400, sample: "The combination of purple and black conveys depth, sophistication, and innovation." },
-  { label: "Body Small / 14", size: 14, weight: 400, sample: "Use Gotham for interface copy, labels, and body paragraphs." },
-  { label: "Caption / 12", size: 12, weight: 500, sample: "CAPTIONS, EYEBROWS & METADATA USE WIDE LETTER-SPACING" },
-];
-
-const families = [
-  { name: "Nexa", role: "Display", weight: "Black 900", family: fonts.display, sample: "Kinetic Purple" },
-  { name: "Gotham", role: "UI & Body", weight: "Book 400 / Bold 700 / Black 900", family: fonts.body, sample: "Guiding data to deeper relationships" },
-  { name: "Montserrat", role: "Support & Data", weight: "Light–ExtraBold", family: fonts.support, sample: "Connect · Analyse · Empower · Expand" },
-  { name: "TT Fors Trial", role: "Editorial Accent", weight: "Regular / Bold", family: fonts.accent, sample: "Evolving relationships together." },
+const weightRoles = [
+  { name: "Regular", token: "--kp-weight-text", use: "Everything people read" },
+  { name: "Medium", token: "--kp-weight-interface", use: "Controls, column headers and small headings" },
+  { name: "Semibold", token: "--kp-weight-heading", use: "Section titles, card titles and key figures" },
+  { name: "Bold", token: "--kp-weight-display", use: "The page title or hero, once per page" },
 ];
 
 export function TypographyScale() {
   return (
     <section id="typography" className="mb-16">
       <p className="mb-3" style={sectionLabel}>Typography</p>
-      <h2 className="mb-3" style={{ fontSize: 40, color: "#0A0A0F" }}>A type system built for momentum.</h2>
-      <p className="mb-10 max-w-2xl" style={{ fontSize: 16, fontFamily: fonts.body, fontWeight: 400, lineHeight: 1.6, color: "#6E6680" }}>
-        Nexa Black drives headlines with bold, geometric confidence — echoing the logo's
-        angular chevrons. Gotham carries the interface. Montserrat supports data and
-        captions. TT Fors Trial adds editorial texture to brand storytelling.
+      <h2 className="mb-3" style={{ ...textStyles.heading2, color: "#0A0A0F" }}>A type system built for momentum.</h2>
+      <p className="mb-10 max-w-2xl" style={{ ...textStyles.body, color: "#6E6680" }}>
+        Size and colour carry the hierarchy, and weight only supports it. Most of a page
+        is regular text. Bold appears once, on the page title or hero.
       </p>
 
-      {/* Font families */}
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Typefaces</p>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
-        {families.map((f) => (
-          <div key={f.name} className="p-5 rounded-[10px]" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
-            <div className="flex items-baseline justify-between mb-3">
-              <p style={{ fontSize: 14, fontFamily: fonts.body, fontWeight: 700, color: "#0A0A0F" }}>{f.name}</p>
-              <p style={{ fontSize: 11, fontFamily: fonts.mono, color: "#7340FF", textTransform: "uppercase", letterSpacing: "0.1em" }}>{f.role}</p>
-            </div>
-            <p style={{ fontFamily: f.family, fontSize: 28, fontWeight: f.name === "Nexa" ? 900 : 400, color: "#0A0A0F", lineHeight: 1.3, marginBottom: 8 }}>
-              {f.sample}
-            </p>
-            <p style={{ fontSize: 12, fontFamily: fonts.mono, color: "#6E6680" }}>Weights: {f.weight}</p>
+      <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>Weights by Role</p>
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+        {weightRoles.map((w) => (
+          <div key={w.token} className="p-4 rounded-[10px]" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
+            <p style={{ ...textStyles.heading2, fontWeight: `var(${w.token})`, color: "#0A0A0F" }}>{w.name}</p>
+            <p className="mb-2" style={{ ...textStyles.bodyS, color: "#6E6680" }}>{w.use}</p>
+            <p style={{ ...textStyles.micro, fontFamily: fonts.mono, color: "#7340FF" }}>{w.token}</p>
           </div>
         ))}
       </div>
 
-      {/* Display / heading scale */}
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Display &amp; Headings — Nexa</p>
-      <div className="flex flex-col gap-6 mb-10">
-        {displayScale.map((s) => (
-          <div key={s.label} className="flex flex-col md:flex-row md:items-end md:gap-6 pb-5" style={{ borderBottom: "1px solid rgba(0,0,0,0.06)" }}>
-            <span style={{ width: 110, flexShrink: 0, fontSize: 12, fontFamily: fonts.mono, color: "#7340FF", marginBottom: 8 }}>{s.label}</span>
-            <p style={{ fontFamily: fonts.display, fontWeight: s.weight, fontSize: s.size, lineHeight: 1.15, color: "#0A0A0F", margin: 0 }}>{s.sample}</p>
-          </div>
-        ))}
-      </div>
+      <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>A Page Using the Levels</p>
+      <TypePageExample />
 
-      {/* Body scale */}
-      <p className="mb-4" style={{ ...sectionLabel, color: "#6E6680" }}>Body &amp; UI Text — Gotham</p>
-      <div className="flex flex-col gap-5">
-        {bodyScale.map((s) => (
-          <div key={s.label} className="flex flex-col md:flex-row md:items-start md:gap-6 pb-5" style={{ borderBottom: "1px solid rgba(0,0,0,0.06)" }}>
-            <span style={{ width: 110, flexShrink: 0, fontSize: 12, fontFamily: fonts.mono, color: "#7340FF", marginBottom: 6 }}>{s.label}</span>
-            <p style={{
-              fontFamily: fonts.body, fontWeight: s.weight, fontSize: s.size, lineHeight: 1.6, color: "#0A0A0F", margin: 0,
-              letterSpacing: s.size === 12 ? "0.12em" : "normal",
-              textTransform: s.size === 12 ? "uppercase" : "none",
-            }}>{s.sample}</p>
+      {groups.map((g) => (
+        <div key={g.title} className="mb-10">
+          <p className="mb-4" style={{ ...textStyles.label, color: "#0A0A0F" }}>{g.title}</p>
+          <div className="flex flex-col gap-4">
+            {g.levels.map((l) => (
+              <div key={l.token} className="flex flex-col md:flex-row md:items-baseline gap-1 md:gap-6 pb-4" style={{ borderBottom: "1px solid rgba(0,0,0,0.06)" }}>
+                <div style={{ width: 150, flexShrink: 0 }}>
+                  <p style={{ ...textStyles.labelS, color: "#0A0A0F" }}>{l.name}</p>
+                  <p style={{ ...textStyles.micro, fontFamily: fonts.mono, color: "#7340FF" }}>{l.token}</p>
+                  <p style={{ ...textStyles.micro, color: "#6E6680" }}>{l.spec}</p>
+                </div>
+                <p style={{ ...l.style, color: "#0A0A0F", minWidth: 0 }}>{l.use}</p>
+              </div>
+            ))}
           </div>
-        ))}
-      </div>
+        </div>
+      ))}
+      <p style={{ ...textStyles.caption, color: "#6E6680" }}>Each spec reads size / line height / weight, in pixels.</p>
     </section>
   );
 }

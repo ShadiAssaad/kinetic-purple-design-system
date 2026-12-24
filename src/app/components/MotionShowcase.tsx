@@ -1,4 +1,4 @@
-import { fonts } from "../../lib/kp-tokens";
+import { accentText, fonts, textStyles } from "../../lib/kp-tokens";
 import { SectionHeader, SubLabel } from "./Showcase";
 
 const motionTable = [
@@ -28,11 +28,11 @@ export function MotionShowcase() {
 
       <SubLabel>Timing &amp; Easing</SubLabel>
       <div className="overflow-hidden rounded-[10px] mb-10" style={{ border: "1px solid rgba(0,0,0,0.08)" }}>
-        <table className="w-full" style={{ fontSize: 13, fontFamily: fonts.body }}>
+        <table className="w-full" style={textStyles.bodyS}>
           <thead>
             <tr style={{ background: "#FAF9FC" }}>
               {["Event", "Duration", "Easing", "Behavior"].map((h) => (
-                <th key={h} className="text-left px-4 py-2" style={{ fontSize: 11, fontFamily: fonts.support, fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: "#6E6680" }}>{h}</th>
+                <th key={h} className="text-left px-4 py-2" style={{ ...textStyles.labelS, color: "#6E6680" }}>{h}</th>
               ))}
             </tr>
           </thead>
@@ -53,8 +53,8 @@ export function MotionShowcase() {
       <ul className="flex flex-col gap-2">
         {rules.map((r) => (
           <li key={r} className="flex items-start gap-3">
-            <span style={{ fontSize: 14, fontWeight: 700, color: "#3BE2CA" }}>✓</span>
-            <span style={{ fontSize: 13, fontFamily: fonts.body, color: "#0A0A0F", lineHeight: 1.5 }}>{r}</span>
+            <span style={{ ...textStyles.label, color: accentText.aqua }}>✓</span>
+            <span style={{ ...textStyles.bodyS, color: "#0A0A0F" }}>{r}</span>
           </li>
         ))}
       </ul>

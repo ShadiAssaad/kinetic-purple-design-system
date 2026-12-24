@@ -1,5 +1,5 @@
 import { Progress } from "./ui/progress";
-import { fonts, secondaryColors } from "../../lib/kp-tokens";
+import { secondaryColors, fonts, textStyles } from "../../lib/kp-tokens";
 import { SectionHeader, Demo, SubLabel } from "./Showcase";
 
 export function ProgressShowcase() {
@@ -30,11 +30,11 @@ export function ProgressShowcase() {
             { label: "Expand", value: 20, color: secondaryColors[1].hex },
           ].map((s) => (
             <div key={s.label} className="flex items-center gap-3">
-              <span style={{ width: 80, fontSize: 12, fontFamily: fonts.body, fontWeight: 700, color: "#0A0A0F" }}>{s.label}</span>
+              <span style={{ ...textStyles.labelS, width: 80, color: "#0A0A0F" }}>{s.label}</span>
               <div style={{ flex: 1, height: 8, background: "#F4F2F8", borderRadius: 9999, overflow: "hidden" }}>
                 <div style={{ width: `${s.value}%`, height: "100%", background: s.color, borderRadius: "inherit" }} />
               </div>
-              <span style={{ width: 36, textAlign: "right", fontSize: 12, fontFamily: fonts.mono, color: "#6E6680" }}>{s.value}%</span>
+              <span style={{ ...textStyles.caption, fontFamily: fonts.mono, width: 36, textAlign: "right", color: "#6E6680" }}>{s.value}%</span>
             </div>
           ))}
         </div>
